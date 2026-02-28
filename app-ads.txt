@@ -1,0 +1,5 @@
+# app-ads.txt для Fillword City (AdMob)
+# Разместите этот файл в КОРНЕ вашего сайта: https://ВАШ_ДОМЕН/app-ads.txt
+# В Google Play Console укажите тот же домен в "Контакты" → "Сайт разработчика"
+
+google.com, pub-2154870263860648, DIRECT, f08c47fec0942fa0
